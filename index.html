@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hunesh Sharma - Full Stack Developer specializing in MERN Stack, Django, AI Integration, and building scalable web applications.">
+    <meta name="keywords" content="Full Stack Developer, MERN Stack, React.js, Node.js, Next.js, Django, FastAPI, MongoDB, PostgreSQL, AI Integration, Web Developer">
+    <meta name="author" content="Hunesh Sharma">
+    <title>Hunesh Sharma | Full Stack Developer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">&lt;HS /&gt;</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Hunesh Sharma</h1>
+                <div class="hero-title-wrapper">
+                    <span class="hero-title">Full Stack Developer</span>
+                    <span class="hero-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Delivering production-ready web applications with
+                    <span class="highlight">MERN Stack</span>,
+                    <span class="highlight">Django</span> &
+                    <span class="highlight">AI Integration</span>
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Hire Me
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fas fa-folder-open"></i>
+                        View Projects
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://www.linkedin.com/in/hunesh-sharma-293447352/" target="_blank" class="social-link" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/hunesh008" target="_blank" class="social-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:mr.hunesh@gmail.com" class="social-link" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-avatar">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="hero-ring ring-1"></div>
+                    <div class="hero-ring ring-2"></div>
+                    <div class="hero-ring ring-3"></div>
+                    <div class="floating-icon icon-1"><i class="fab fa-react"></i></div>
+                    <div class="floating-icon icon-2"><i class="fab fa-node-js"></i></div>
+                    <div class="floating-icon icon-3"><i class="fas fa-database"></i></div>
+                    <div class="floating-icon icon-4"><i class="fas fa-robot"></i></div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a <span class="highlight">Full Stack Software Developer</span> with 2+ years of experience delivering production-ready web applications for CRM, SaaS, and enterprise projects.
+                    </p>
+                    <p>
+                        I specialize in <span class="highlight">MERN Stack</span>, <span class="highlight">Django</span>, <span class="highlight">Next.js</span>, REST API design, unit testing, RBAC, database optimization, DevOps, and <span class="highlight">AI integrations</span>. I ship features consistently in Agile teams.
+                    </p>
+                    <p>
+                        Currently working at <span class="highlight">Solaroot Engineering Services Pvt Ltd</span>, building scalable CRM modules and optimizing database performance for production systems.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="info-card">
+                        <div class="info-item">
+                            <i class="fas fa-user"></i>
+                            <div>
+                                <span class="info-label">Name</span>
+                                <span class="info-value">Hunesh Sharma</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Bhiwani, Haryana, India</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="info-label">Email</span>
+                                <span class="info-value">mr.hunesh@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="info-label">Phone</span>
+                                <span class="info-value">+91-9094951000</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <span class="info-label">Status</span>
+                                <span class="info-value status-available">Available for Opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                Skills & Technologies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <p>JavaScript (ES6+), TypeScript, Python</p>
+                    <div class="skill-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <p>React.js, Next.js, HTML5, CSS3, SASS, Tailwind CSS, Webpack, Vite</p>
+                    <div class="skill-tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">Vite</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <p>Node.js, Express.js, Django, FastAPI, REST API, GraphQL, Microservices</p>
+                    <div class="skill-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">GraphQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Databases</h3>
+                    </div>
+                    <p>MongoDB, PostgreSQL, Redis, MySQL, Query Optimization, Indexing</p>
+                    <div class="skill-tags">
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Redis</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>DevOps & Cloud</h3>
+                    </div>
+                    <p>AWS EC2, Docker, Nginx, CI/CD, Vercel, Netlify, Linux</p>
+                    <div class="skill-tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Nginx</span>
+                        <span class="tag">CI/CD</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Auth & Security</h3>
+                    </div>
+                    <p>JWT, OAuth2, RBAC, Row-Level Security</p>
+                    <div class="skill-tags">
+                        <span class="tag">JWT</span>
+                        <span class="tag">OAuth2</span>
+                        <span class="tag">RBAC</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI & Automation</h3>
+                    </div>
+                    <p>OpenAI API, LLM Integration, Prompt Engineering, Celery, Redis Caching</p>
+                    <div class="skill-tags">
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">LLM Integration</span>
+                        <span class="tag">Celery</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-vial"></i>
+                        <h3>Testing & Practices</h3>
+                    </div>
+                    <p>Jest, Postman, Unit & Integration Testing, Agile, Scrum, Code Review</p>
+                    <div class="skill-tags">
+                        <span class="tag">Jest</span>
+                        <span class="tag">Agile</span>
+                        <span class="tag">Code Review</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech Stack Icons -->
+            <div class="tech-stack">
+                <h3 class="tech-title">Technologies I Work With</h3>
+                <div class="tech-icons">
+                    <div class="tech-icon" title="React.js">
+                        <i class="fab fa-react"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="tech-icon" title="Node.js">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="tech-icon" title="JavaScript">
+                        <i class="fab fa-js-square"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tech-icon" title="TypeScript">
+                        <i class="fas fa-code"></i>
+                        <span>TypeScript</span>
+                    </div>
+                    <div class="tech-icon" title="Python">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="tech-icon" title="MongoDB">
+                        <i class="fas fa-leaf"></i>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="tech-icon" title="PostgreSQL">
+                        <i class="fas fa-database"></i>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <div class="tech-icon" title="Docker">
+                        <i class="fab fa-docker"></i>
+                        <span>Docker</span>
+                    </div>
+                    <div class="tech-icon" title="AWS">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS</span>
+                    </div>
+                    <div class="tech-icon" title="Git">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="tech-icon" title="Linux">
+                        <i class="fab fa-linux"></i>
+                        <span>Linux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                Work Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-info">
+                                <h3 class="company">Solaroot Engineering Services Pvt Ltd</h3>
+                                <p class="position">Software Developer (Full Stack)</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="date"><i class="fas fa-calendar-alt"></i> Dec 2024 - Present</span>
+                                <span class="location"><i class="fas fa-map-marker-alt"></i> Gurugram, Haryana (Hybrid)</span>
+                            </div>
+                        </div>
+                        <p class="timeline-summary">Building scalable CRM modules and optimizing full-stack performance for production systems.</p>
+                        <ul class="timeline-highlights">
+                            <li>Developed full-stack CRM modules in <span class="highlight">React.js</span> and <span class="highlight">Node.js</span>; cut page load time by <span class="highlight">30%</span> via code splitting</li>
+                            <li>Designed REST APIs for <span class="highlight">10+ features</span>; added Jest unit tests that caught 15+ bugs before production</li>
+                            <li>Rewrote <span class="highlight">MongoDB</span> aggregation pipelines with compound indexes, reducing query time by <span class="highlight">25%</span></li>
+                        </ul>
+                        <span class="current-badge">Current</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-info">
+                                <h3 class="company">Freelance Full Stack Developer</h3>
+                                <p class="position">Self-Employed (Remote)</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="date"><i class="fas fa-calendar-alt"></i> Jan 2023 - Nov 2024</span>
+                                <span class="location"><i class="fas fa-map-marker-alt"></i> Remote</span>
+                            </div>
+                        </div>
+                        <p class="timeline-summary">Delivered end-to-end client projects including SaaS CRM, collaboration platform, and education management system.</p>
+                        <ul class="timeline-highlights">
+                            <li>Delivered <span class="highlight">4+ client projects</span> end-to-end including a multi-tenant SaaS CRM, collaboration platform, and education management system using React, Next.js, Django, and Node.js</li>
+                            <li>Architected scalable backends with <span class="highlight">PostgreSQL</span> row-level security, <span class="highlight">Redis</span> caching, and <span class="highlight">Celery</span> task queues; automated 5 workflows, halving report generation time</li>
+                            <li>Integrated <span class="highlight">OpenAI API</span> for AI-powered report generation and team Q&A assistant features</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-info">
+                                <h3 class="company">HCLTech</h3>
+                                <p class="position">Software Developer</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="date"><i class="fas fa-calendar-alt"></i> Oct 2021 - Dec 2022</span>
+                                <span class="location"><i class="fas fa-map-marker-alt"></i> Noida, Uttar Pradesh</span>
+                            </div>
+                        </div>
+                        <p class="timeline-summary">Contributed to enterprise full-stack applications serving thousands of production users.</p>
+                        <ul class="timeline-highlights">
+                            <li>Contributed to enterprise full-stack applications serving <span class="highlight">thousands of production users</span></li>
+                            <li>Executed full <span class="highlight">SDLC</span> -- requirements, development, unit testing, QA, and CI/CD deployment</li>
+                            <li>Applied Git workflows and code reviews in an <span class="highlight">Agile team of 15+ developers</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <!-- Live Projects First -->
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-shopping-bag"></i></div>
+                        <span class="pcard-label">E-Commerce</span>
+                    </div>
+                    <h3 class="pcard-title">Cheveux</h3>
+                    <p class="pcard-desc">Premium hair care & beauty e-commerce platform with seamless shopping experience</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>Express.js</span>
+                    </div>
+                    <a href="https://mycheveux.com/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fab fa-ethereum"></i></div>
+                        <span class="pcard-label">Blockchain</span>
+                    </div>
+                    <h3 class="pcard-title">Hewe.io</h3>
+                    <p class="pcard-desc">Blockchain utility platform with decentralized solutions and Web3 integrations</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Web3</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <a href="https://hewe.io/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-gamepad"></i></div>
+                        <span class="pcard-label">Gaming</span>
+                    </div>
+                    <h3 class="pcard-title">Hewe.club</h3>
+                    <p class="pcard-desc">Blockchain-powered gaming platform with play-to-earn mechanics and crypto rewards</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Web3</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.heweclub&hl=en_IN" target="_blank" class="pcard-link"><i class="fab fa-google-play"></i> Play Store</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-home"></i></div>
+                        <span class="pcard-label">Real Estate</span>
+                    </div>
+                    <h3 class="pcard-title">Menzill</h3>
+                    <p class="pcard-desc">Real estate platform for property listings, search, and management with advanced filtering</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>Express.js</span>
+                    </div>
+                    <a href="https://menzill.com/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-plane"></i></div>
+                        <span class="pcard-label">Aviation</span>
+                    </div>
+                    <h3 class="pcard-title">Seven Air Aviation</h3>
+                    <p class="pcard-desc">Private jet booking platform with real-time availability and flight management</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>Express.js</span>
+                    </div>
+                    <a href="https://sevenairaviation.com/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-truck"></i></div>
+                        <span class="pcard-label">Logistics</span>
+                    </div>
+                    <h3 class="pcard-title">Skalet</h3>
+                    <p class="pcard-desc">US trucking industry platform with fleet tracking and dispatch management</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>Express.js</span>
+                    </div>
+                    <a href="https://www.skaletgroup.com/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-shopping-cart"></i></div>
+                        <span class="pcard-label">E-Commerce</span>
+                    </div>
+                    <h3 class="pcard-title">Braj Kunj Seva</h3>
+                    <p class="pcard-desc">E-commerce platform for religious and spiritual products with secure payments</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>Express.js</span>
+                    </div>
+                    <a href="https://brajkunjseva.com/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-globe"></i></div>
+                        <span class="pcard-label">Corporate</span>
+                    </div>
+                    <h3 class="pcard-title">Forge Trading & Construction</h3>
+                    <p class="pcard-desc">Bilingual corporate website with multi-language support for trading company</p>
+                    <div class="pcard-tech">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>i18n</span>
+                    </div>
+                    <a href="https://forgetc.com/" target="_blank" class="pcard-link"><i class="fas fa-external-link-alt"></i> Visit Site</a>
+                </div>
+
+                <!-- Internal / No-Link Projects -->
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-solar-panel"></i></div>
+                        <span class="pcard-label">CRM</span>
+                    </div>
+                    <h3 class="pcard-title">RePwr -- Solar CRM</h3>
+                    <p class="pcard-desc">Solar CRM with Deals, Inventory, Finance modules, 5 RBAC roles and real-time dashboards</p>
+                    <div class="pcard-tech">
+                        <span>Next.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>Tailwind</span>
+                        <span>Zustand</span>
+                        <span>Socket.io</span>
+                    </div>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-building"></i></div>
+                        <span class="pcard-label">SaaS</span>
+                    </div>
+                    <h3 class="pcard-title">Prootly -- Multi-Tenant SaaS CRM</h3>
+                    <p class="pcard-desc">Multi-tenant CRM with per-client data isolation, row-level security across 9 modules</p>
+                    <div class="pcard-tech">
+                        <span>Django</span>
+                        <span>Next.js</span>
+                        <span>PostgreSQL</span>
+                        <span>Redis</span>
+                        <span>Celery</span>
+                    </div>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-comments"></i></div>
+                        <span class="pcard-label">Collaboration</span>
+                    </div>
+                    <h3 class="pcard-title">Avaflow -- Workplace Tool</h3>
+                    <p class="pcard-desc">Collaboration platform with chat, video meetings, task management and AI-powered Q&A</p>
+                    <div class="pcard-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>FastAPI</span>
+                        <span>Go</span>
+                        <span>MongoDB</span>
+                        <span>OpenAI</span>
+                    </div>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="pcard-header">
+                        <div class="pcard-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <span class="pcard-label">EdTech</span>
+                    </div>
+                    <h3 class="pcard-title">Bright Future Institute</h3>
+                    <p class="pcard-desc">Coaching platform with student signup-approval, 10 admin modules and automated fee reminders</p>
+                    <div class="pcard-tech">
+                        <span>Next.js</span>
+                        <span>Firebase</span>
+                        <span>Cloudinary</span>
+                        <span>Tailwind CSS</span>
+                        <span>TypeScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05.</span>
+                Education
+            </h2>
+            <div class="education-card">
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="education-content">
+                    <h3 class="degree">Bachelor of Science -- Computer Science</h3>
+                    <p class="institution">
+                        <i class="fas fa-university"></i>
+                        Vaish College, Bhiwani, Haryana
+                    </p>
+                    <p class="education-date">
+                        <i class="fas fa-calendar-alt"></i>
+                        2022 - 2025
+                    </p>
+                    <p class="education-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Bhiwani, Haryana, India
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">06.</span>
+                Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3>Let's Work Together!</h3>
+                    <p>
+                        I'm currently looking for new opportunities and my inbox is always open. 
+                        Whether you have a question, a project idea, or just want to say hi, 
+                        I'll try my best to get back to you!
+                    </p>
+                    <div class="contact-info">
+                        <a href="mailto:mr.hunesh@gmail.com" class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>mr.hunesh@gmail.com</span>
+                        </a>
+                        <a href="tel:+919094951000" class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91-9094951000</span>
+                        </a>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bhiwani, Haryana, India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mr.hunesh@gmail.com&su=Hello%20Hunesh%20-%20From%20Portfolio" target="_blank" class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </a>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/hunesh-sharma-293447352/" target="_blank" class="social-btn" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/hunesh008" target="_blank" class="social-btn" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:mr.hunesh@gmail.com" class="social-btn" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by <span class="highlight">Hunesh Sharma</span>
+                </p>
+                <p class="footer-copyright">
+                    © 2026 All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
